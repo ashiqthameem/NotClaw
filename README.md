@@ -56,3 +56,9 @@ Swift and SwiftUI, built by `build.sh` without Xcode.
 - `Helper/`: reads what's playing
 - `Resources/sprites/`: his animation frames, mostly drawn by `Tools/draw_sprites.py`
 - `Tools/hooks.py`: connects and disconnects Claude Code
+
+## License
+
+Copyright (C) 2026 ashiqthameem. The code is licensed under [AGPL-3.0](LICENSE).
+
+The license does not cover the Clawd character, which belongs to Anthropic.
